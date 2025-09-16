@@ -1,0 +1,13 @@
+<html>
+<head>
+  <title>Student Profile</title>
+</head>
+<body>
+  <h2>Student Profile</h2>
+  <img src="https://via.placeholder.com/100" alt="Student Photo">
+  <p><b>Name:</b>Kavya</p>
+  <p><b>Roll No:</b>18</p>
+  <p><b>Branch:</b> BCA</p>
+  <p><b>Email:</b> kavyaaithabathula@gmail.com</p>
+</body>
+</html>
